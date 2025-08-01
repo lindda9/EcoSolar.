@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoSolar</title>
+  <style>
+    :root {
+      --verde-oscuro: #2e3e29;
+      --verde-claro: #7bb274;
+      --amarillo: #f5cb5c;
+      --fondo: #fdfaf6;
+      --texto: #333;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--fondo);
+      color: var(--texto);
+    }
+    header {
+      background-color: var(--verde-oscuro);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    .logo {
+      width: 120px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #00000055;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: var(--amarillo);
+      flex-wrap: wrap;
+    }
+    nav button {
+      background: none;
+      border: none;
+      color: var(--verde-oscuro);
+      padding: 1rem;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+    nav button:hover {
+      background-color: #ffeaa7;
+    }
+    section {
+      display: none;
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    section.active {
+      display: block;
+    }
+    footer {
+      background-color: var(--verde-claro);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="https://chat.openai.com/_next/image?url=https%3A%2F%2Ffiles.oaiusercontent.com%2Ffile-GfuNLhgXTfvSNEzTT5VZLW%2Fdf12e963-6536-4832-b4d8-7f681bd71a83.png&w=384&q=75" alt="EcoSolar Logo">
+    <h1>EcoSolar</h1>
+    <p>Innovación ecológica con materiales reciclados y energía solar</p>
+  </header>
+
+  <nav>
+    <button onclick="showSection('inicio')">Inicio</button>
+    <button onclick="showSection('que-es')">¿Qué es?</button>
+    <button onclick="showSection('beneficios')">Beneficios</button>
+    <button onclick="showSection('inversion')">Inversión</button>
+    <button onclick="showSection('taller')">Taller</button>
+    <button onclick="showSection('contacto')">Contacto</button>
+  </nav>
+
+  <section id="inicio" class="active">
+    <h2>Bienvenidos a EcoSolar</h2>
+    <p>Un proyecto que busca cuidar el planeta con innovación. Nuestro ventilador ecológico está hecho con botellas recicladas y funciona con energía solar.</p>
+  </section>
+
+  <section id="que-es">
+    <h2>¿Qué es EcoSolar?</h2>
+    <p>Es un ventilador ecológico hecho con materiales reciclados y energía solar. Ayuda a disminuir la basura plástica y promueve energías limpias.</p>
+  </section>
+
+  <section id="beneficios">
+    <h2>Beneficios para la comunidad</h2>
+    <ul>
+      <li>Reduce el uso de energía eléctrica</li>
+      <li>Reutiliza botellas de plástico</li>
+      <li>Conciencia ecológica para niños y jóvenes</li>
+      <li>Apoya los Objetivos de Desarrollo Sostenible</li>
+    </ul>
+  </section>
+
+  <section id="inversion">
+    <h2>Inversión y materiales</h2>
+    <ul>
+      <li>Motor pequeño: comprado</li>
+      <li>Panel solar: comprado</li>
+      <li>Botellas de plástico: recicladas</li>
+      <li>Cartón, cinta, tijeras y silicón: aportados</li>
+    </ul>
+  </section>
+
+  <section id="taller">
+    <h2>Taller de acción social</h2>
+    <p>Se llevará a cabo en una comunidad escolar. Se invitará a 30 personas a crear su propio ventilador ecológico con materiales reciclados.</p>
+    <p><strong>Fecha:</strong> Por definir</p>
+    <p><strong>Duración:</strong> 2 horas</p>
+    <p><strong>Materiales:</strong> Incluidos</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Lugar:</strong> Comunidad educativa local</p>
+    <p><strong>Email:</strong> ecosolar.proyecto@gmail.com</p>
+    <p><strong>Instagram:</strong> @ecosolar.mx</p>
+  </section>
+
+  <footer>
+    <p>© 2025 EcoSolar - Proyecto con impacto ecológico y social</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
